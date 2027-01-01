@@ -1,6 +1,6 @@
 #!/bin/bash
 
-chown :$2 $1
+chown root:$2 $1
 chmod g+s $1
 chmod o-rwx $1
 
