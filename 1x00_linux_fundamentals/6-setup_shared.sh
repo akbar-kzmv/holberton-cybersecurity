@@ -1,3 +1,3 @@
 #!/bin/bash
-mkdir -p "$1" && chown :"$2" "$1" && chmod 3770 "$1"
+mkdir -p "$1" && sudo chown :"$2" "$1" && sudo chmod 3770 "$1"
 
